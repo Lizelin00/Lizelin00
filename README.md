@@ -9,10 +9,8 @@
 ## 🚀 Research Focus
 
 - 🕵️ Deepfake Detection & Media Forensics  
-- 🔐 AI Security (Backdoor / Adversarial Attacks)  
-- 🧮 Homomorphic Encryption (CKKS-based Secure Inference)  
-- 🧬 Robust Deep Learning Systems  
-
+- 🔐 AI Security 
+- 🧮 Homomorphic Encryption 
 ---
 
 ## 🧰 Tech Stack
@@ -22,22 +20,6 @@
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📂 Featured Projects
-
-### 🔹 Deepfake Detection System
-Robust detection framework for manipulated facial content.
-
-### 🔹 CKKS Secure Inference
-Privacy-preserving fingerprint liveness detection using homomorphic encryption.
-
-### 🔹 FF++ Dataset Toolkit
-Automated FaceForensics++ preprocessing pipeline (frame extraction + face cropping).
-
-### 🔹 Backdoor Attack Simulation
-Implementation of multiple adversarial backdoor attack strategies on STL-10.
 
 ---
 
@@ -60,12 +42,10 @@ Implementation of multiple adversarial backdoor attack strategies on STL-10.
 > Building **secure, robust, and privacy-preserving AI systems** for real-world deployment.
 
 ---
-
 ## 📫 Contact
 
 - GitHub: https://github.com/Lizelin00  
-- Email: your-email@example.com  
-
+- Email: zelin301784@gmail.com
 ---
 
 ⭐ *If you like my projects, feel free to star them!*
